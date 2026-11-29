@@ -121,15 +121,15 @@ button{
 }
 
 .primary:hover{
-    background:#1d4ed8;
+    background:#1145d2;
 }
 
 .secondary{
-    background:#e2e8f0;
+    background:#ff0000;
 }
 
 .secondary:hover{
-    background:#cbd5e1;
+    background:#790000;
 }
 
 .result pre{
@@ -224,7 +224,7 @@ button{
                         生成
                     </button>
 
-                    <button class="secondary" onclick="copyResult()">
+                    <button class="primary" onclick="copyResult()">
                         コピー
                     </button>
 
@@ -425,9 +425,15 @@ function generate(){
         hasil.push("");
     }
 
+   if(produkTerisi > 1){
     hasil.push(
         `総計　${grandTotal}個`
     );
+    }else{
+    hasil.push(
+        `合計　${grandTotal}個`
+    );
+    }
 
     document.getElementById("hasil").textContent =
         hasil.join("\n");
